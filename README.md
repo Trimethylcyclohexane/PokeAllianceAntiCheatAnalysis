@@ -7,14 +7,7 @@
 > point. If I remember correctly, PokeAlliance did ship an anti-cheat before — most likely user-mode —  
 > which was later removed because of false positives. As of the 2026-09-15 build a user-mode one is  
 > back, and it is a different design from the one that was removed — see §3.
->
-> **I do not recommend using a bot.** The client is not what will catch you; the server is. If its  
-> heuristics flag you, a GM comes and checks you by hand, and no amount of client-side work protects  
-> you from that.
->
-> This is **mostly static analysis**, (will do dynamic soon), and I will keep updating it over time as the client and the  
-> server-side behaviour change.
->
+
 > *Last updated 2026-09-15 — analysed build: 2026-09-15.*
 
 PokeAlliance is a PokeTibia (an OTCv8-based Pokémon MMO). This document answers one question about its client `PokeAlliance_dx.exe` (x86-64 PE, ~36 MB, base `0x140000000`, MSVC C++, ~57,526 functions): does it try to stop you from debugging, hooking, or tampering with it?
