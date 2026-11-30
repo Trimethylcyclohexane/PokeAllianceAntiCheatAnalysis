@@ -1,6 +1,6 @@
 # PokeAlliance — Anti-Cheat / Anti-Analysis Audit
 
-Analysed build: `PokeAlliance_dx.exe`, 2026-11-25 (x86-64 PE, 111,984,640 bytes, base `0x7ff66d7a0000`, MSVC C++, Themida-packed). All addresses are RVAs into that image. Last updated 2026-11-30.
+Analysed build: `PokeAlliance_gl.exe`, 2026-11-25 (x86-64 PE, 111,984,640 bytes, base `0x7ff66d7a0000`, MSVC C++, Themida-packed). All addresses are RVAs into that image. Last updated 2026-11-30.
 
 PokeAlliance is a PokéTibia — an OTCv8-based Pokémon MMO with a large botting scene. It does not stop you from debugging, hooking or tampering in any readable code. What exists instead is reporting: on request the client enumerates running processes, loaded modules and window titles, and at login it uploads a hardware fingerprint. Every punitive decision is made server-side. Two things are local — a scanner that reports the processes holding a handle to the client, including their command lines, and a hypervisor check that nothing calls.
 
